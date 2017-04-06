@@ -36,3 +36,18 @@ In Hyper-v Manager select new virtual machine
 Summary
 ![Summary](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/Summary.JPG)
 
+Preparing to Install Ubuntu
+1. Click the Install Ubuntu
+![Install Ubuntu](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/InstallUbuntu.JPG)
+2. leave both boxes unchecked
+![Step 2](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/step2.JPG)
+3. check the top box to clear anything on the disk
+![step 3](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/step3.JPG)
+4. Select Time Zone
+![select time zone](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/timeZone.JPG)
+5. Select Language
+![select language](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/language.JPG)
+6. Login information
+![login info](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/loginInfor.JPG)
+7. Installs then you need to login
+![installing](https://github.com/James0831/ITC-136/blob/master/UbuntuSetup/Installing.JPG)
