@@ -5,6 +5,7 @@ This documents how to install Ubuntu on a VM
 
 From srv12
 1. srv12
+![srv12](https://github.com/James0831/ITC-136/blob/master/Ubuntu/srv12.JPG)
 2. File Share
 3. Disc Images
 4. Linux OS's
@@ -13,13 +14,25 @@ From srv12
 7. 16
 8. 64
 9. ubuntu-16.04-desktop-amd64  copy this
+![File Path](https://github.com/James0831/ITC-136/blob/master/Ubuntu/FilePath.JPG)
 
 In Hyper-v Manager select new virtual machine
+![Select New](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/selectNew.JPG)
 1. Before You Begin - next
+![Before you begin](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/BeforeYouBegin.JPG)
 2. Specify Name and Location - create new name, select the box, and location
+![Specify name and location](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/SpecifyNameLocation.JPG)
 3. Specify Generation - Generation 1
+![specify generation](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/SpecifyGeneration.JPG)
 4. Assign Memory - Startup memory: 4096, uncheck dynamic memory
+![Assign Memory](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/AssignMemory.JPG)
 5. Configure Networking - connection: Ext (Internet Connection
+![Configure networking](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/ConfigureNetworking.JPG)
 6. Connect Virtual Hard Disk - Change location: C:\Users\jcarroll\Documents\, Size: 20GB
+![Connect Virtual hard disk](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/ConnectVirtualHardDisk.JPG)
 7. Installation Options - Install an operating sysem from a bootable CD/DVD-ROM
      Select the Image File that was downloaded from Ubuntu on the desktop
+![Installation Options](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/InstallationOptions.JPG)\
+Summary
+![Summary](https://github.com/James0831/ITC-136/blob/master/Hyper-v%20instal/Summary.JPG)
+
