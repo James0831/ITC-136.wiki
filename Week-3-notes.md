@@ -11,21 +11,21 @@ Apache License 2.0
 <p>When using the Apache License 2.0 people are allowed to use it for commercial use, modify, and distribute the software. 
 They also have to opportunity to use the software for any private use and the license provides an express grant of patent rights from the contributors. When using the software there needs to be a copy of the license and a copyright notice must be included with the software. If changes were made to the code it needs to be documented</p>
 <p>Some of the limitations that come with using the license. There is no warranty when using Apache License 2.0 and it is explicitly stated in the license. When using this license you are also not granted the trademark rights, even though licenses without such a statement probably do not grant any implicit trademark rights.</p>
-## Working with Ubuntu Terminal:
+<h2> Working with Ubuntu Terminal:</h2>
 <br>
-<br>root@sutdent-Virtual-Machine:/home/sutdent/Desktop# history
-<br>apt-get install kde //used to install kde
-<br>apt-get remove kubuntu-desktop  //removes the download off of the desktop
-<br>lsof | more  //lsof list of files the pipe | is used to add to commands together
-<br>more   // more lets you go page by page
-<br>less  // lets you use the arrow keys to navigate the page
-<br>lsof -i :80
-<br>man more  //man is the manual - this looks up the manual for more
-<br>kill //kills the program when you put the pid number after
-<br>apt-cache search firefox
-<br>whereis libreoffice    //searches the files for libreoffice
-<br>/usr/bin/libreoffice&  //opens up libreoffice
-<br>ps aux | grep libreoffice
+<br>- root@sutdent-Virtual-Machine:/home/sutdent/Desktop# history
+<br>- apt-get install kde //used to install kde
+<br>- apt-get remove kubuntu-desktop  //removes the download off of the desktop
+<br>- lsof | more  //lsof list of files the pipe | is used to add to commands together
+<br>- more   // more lets you go page by page
+<br>- less  // lets you use the arrow keys to navigate the page
+<br>- lsof -i :80
+<br>- man more  //man is the manual - this looks up the manual for more
+<br>- kill //kills the program when you put the pid number after
+<br>- apt-cache search firefox
+<br>- whereis libreoffice    //searches the files for libreoffice
+<br>- /usr/bin/libreoffice&  //opens up libreoffice
+<br>- ps aux | grep libreoffice
 
 
     1  ifconfig
