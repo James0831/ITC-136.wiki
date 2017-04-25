@@ -8,4 +8,5 @@ GNU General Public License v3[(GPL-3)](https://tldrlegal.com/license/gnu-general
 Apache License 2.0
 <br>What can we do with this license/ what would we use it for?
 <br>Write a wiki page explaining what this license allows you to do with your code and how others can (or can't) use or copy your code.  Length: 1-2 paragraphs.
-
+<p>When using the Apache License 2.0 people are allowed to use it for commercial use, modify, and distribute the software. 
+They also have to opportunity to use the software for any private use and the license provides an express grant of patent rights from the contributors. When using the software there needs to be a copy of the license and a copyright notice must be included with the software. If changes were made to the code it needs to be documented</p>
