@@ -26,10 +26,10 @@ They also have to opportunity to use the software for any private use and the li
 <br>- whereis libreoffice    //searches the files for libreoffice
 <br>- /usr/bin/libreoffice&  //opens up libreoffice
 <br>- ps aux | grep libreoffice
-
+<br>- sudo su //used to get down to the root and requires a password
+<br>- git  //used to talk with github
 
     1  ifconfig
-    2  sudo su
     3  exit
     4  sudo su
     5  whoami
