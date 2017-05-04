@@ -15,6 +15,8 @@
 <br>you would use sudo cat /etc/passwd | less
 <br> man -k //searches the man pages for the keyword that you enter after  man -k passwd
 <br>? apropos passwd
+<br>pkexec visudo  //if i break my sudoers file  [here](https://askubuntu.com/questions/73864/how-to-modify-an-invalid-etc-sudoers-file-it-throws-an-error-and-its-not-allo)
+<br>
  
 
 <br>  diff sshd_config sshd_config.orig
