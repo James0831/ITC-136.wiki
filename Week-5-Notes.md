@@ -7,6 +7,7 @@
 <br>  vim sshd_config
 <br>   pwd
 <br>   ls -l
+<br> adduser (username) // this will add a user name and then ask for the password
 <br> visudo  //lets you make edits who has root permissions
 <br> add the users under User privilege specification
 <br>add the user name followed by what privileges they have
