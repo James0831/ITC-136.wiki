@@ -1,0 +1,7 @@
+* how to install is config
+* how to add users
+* how to ssh to another machine via PuTTy and the commandline
+
+## Create User accounts and connect via ssh
+<p>When creating a user on Ubuntu you will need to use the adduser command followed by the user name of your choice. Once the name is created it will prompt you to enter the password for the new user. You will have to option to enter some personal information about the use. Full Name, Room Number, Work Phone, Home Phone, and Other. Once all of this information is entered you will be prompted to see if all of the information is correct. Select ‘y’ if true.</p>
+<p>Once the user is created you can use PuTTY to enter the IP address of the other user. It will open a terminal and ask who you want to login as. Enter the username. Then you will be prompted for the password. Once you enter the password you will have access to that user on a different machine.</p>
