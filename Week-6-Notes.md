@@ -22,12 +22,13 @@ Project is used to put people in groups by the things they're working on. Users,
 <br>
 On a User system every user gets their own group depending on who they want to work on their files. When a user is created, so is a group by the same group name.
 </br>
-<br>to login to a machine from the terminal use// ssh [username]@IPaddress
-
-* how to install is config
-* how to add users
-* how to ssh to another machine via PuTTy and the commandline
-
+* to login to a machine from the terminal use// ssh [username]@IPaddress
+* sudo su gives you all permissions to everything
+* you are then the root and UID is 0 when not root you are 1000
+* never give users sudo su permissions and you should only use sudo
+* security games for linux that you can download
+* 
+### User addmin lab
 
 
 
