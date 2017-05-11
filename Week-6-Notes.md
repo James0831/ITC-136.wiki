@@ -21,14 +21,11 @@ Two philosophies for creating groups, Project and User.
 Project is used to put people in groups by the things they're working on. Users, Staff
 <br>
 On a User system every user gets their own group depending on who they want to work on their files. When a user is created, so is a group by the same group name.
+</br>
 
-
-
-
-
-
-
-
+* how to install is config
+* how to add users
+* how to ssh to another machine via PuTTy and the commandline
 
 
 
