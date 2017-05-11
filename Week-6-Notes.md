@@ -22,6 +22,7 @@ Project is used to put people in groups by the things they're working on. Users,
 <br>
 On a User system every user gets their own group depending on who they want to work on their files. When a user is created, so is a group by the same group name.
 </br>
+<br>to login to a machine from the terminal use// ssh [username]@IPaddress
 
 * how to install is config
 * how to add users
