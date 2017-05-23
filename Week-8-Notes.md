@@ -15,4 +15,20 @@
 * echo "This is the itc136 ln /usr/local/bin/itc136" to the file
 * chmod +x //change mode  and this is +x add execute
 * Wrote to the /usr/local/games/  file
-* 
+* free -m // show the free memory -h will make it easier to read
+* [varname]=$(free -mh | grep Mem: | awk '{print$7}') //created a variable name memfree to show the available memory
+* sudo vim /usr/local/bin/stats
+* created a script in stats
+
+
+
+
+
+
+
+
+
+
+
+
+
