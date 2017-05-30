@@ -29,71 +29,71 @@ They also have to opportunity to use the software for any private use and the li
 <br>- sudo su //used to get down to the root and requires a password
 <br>- git  //used to talk with github
 
-    1  ifconfig
-    3  exit
-    4  sudo su
-    5  whoami
-    6  ps
-    7  ps aux
-    8  ps aux | more
-    9  ps aux | grep firefox
-   10  kill 5022
-   11  ps aux | grep terminal
-   12  kill 1824
-   13  apt-cache search pdf
-   14  apt-cache search pdf | more
-   15  whoami
-   16  top
-   17  clear
-   18  top
-   19  lsof
-   20  lsof | more
-   21  sudo su
-   22  /usr/bin/libreoffice&
-   23  ps aux | grep libreoffice
-   24  top
-   25  ps aux | grep libreoffice
-   26  /usr/bin/libreoffice&
-   27  ls -l
-   28  clear
-   29  ls
-   30  ls /
-   31  ls -l
-   32  chmod 600 Pictures/
-   33  ls -l
-   34  cd Videos/
-   35  ls -l
-   36  cd ..
-   37  ls -l
-   38  cd Pictures/
-   39  chmod +x Pictures/
-   40  ls -l
-   41  cd Pictures/
-   42  ls -l
-   43  ls -l /usr/bin/libreoffice 
-   44  ls -l /usr/lib/libreoffice/program/soffice
-   45  sudo su
-   46  /usr/lib/libreoffice/program/soffice
-   47  cd ~
-   48  ls -l
-   49  cd ~
-   50  cd Desktop/
-   51  ls -l
-   52  echo "test" >> test.text
-   53  echo "test"
-   54  vim 
-   55  vi test.sh
-   56  ls -l
-   57  chmod +x test.sh 
-   58  ./test.sh 
-   59  chmod -x test.sh 
-   60  ./test.sh 
-   61  chmod +x test.sh 
-   62  ./test.sh 
-   63  vi test.
-   64  vi test.sh
-   65  echo $PATH
-   66  ./test.sh
-   67  sudo su
-   68  history
+1.  ifconfig
+    3.  exit
+    4.  sudo su
+    5.  whoami
+    6.  ps
+    7.  ps aux
+    8.  ps aux | more
+    9.  ps aux | grep firefox
+   10.  kill 5022
+   11.  ps aux | grep terminal
+   12.  kill 1824
+   13.  apt-cache search pdf
+   14.  apt-cache search pdf | more
+   15.  whoami
+   16.  top
+   17.  clear
+   18.  top
+   19.  lsof
+   20.  lsof | more
+   21.  sudo su
+   22.  /usr/bin/libreoffice&
+   23.  ps aux | grep libreoffice
+   24.  top
+   25.  ps aux | grep libreoffice
+   26.  /usr/bin/libreoffice&
+   27.  ls -l
+   28.  clear
+   29.  ls
+   30.  ls /
+   31.  ls -l
+   32.  chmod 600 Pictures/
+   33.  ls -l
+   34.  cd Videos/
+   35.  ls -l
+   36.  cd ..
+   37.  ls -l
+   38.  cd Pictures/
+   39.  chmod +x Pictures/
+   40.  ls -l
+   41.  cd Pictures/
+   42.  ls -l
+   43.  ls -l /usr/bin/libreoffice 
+   44.  ls -l /usr/lib/libreoffice/program/soffice
+   45.  sudo su
+   46.  /usr/lib/libreoffice/program/soffice
+   47.  cd ~
+   48.  ls -l
+   49.  cd ~
+   50.  cd Desktop/
+   51.  ls -l
+   52.  echo "test" >> test.text
+   53.  echo "test"
+   54.  vim 
+   55.  vi test.sh
+   56.  ls -l
+   57.  chmod +x test.sh 
+   58.  ./test.sh 
+   59.  chmod -x test.sh 
+   60.  ./test.sh 
+   61.  chmod +x test.sh 
+   62.  ./test.sh 
+   63.  vi test.
+   64.  vi test.sh
+   65.  echo $PATH
+   66.  ./test.sh
+   67.  sudo su
+   68.  history
 
