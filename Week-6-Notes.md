@@ -28,7 +28,7 @@ On a User system every user gets their own group depending on who they want to w
 * never give users sudo su permissions and you should only use sudo
 * security games for linux that you can download
 * 
-### User addmin lab
+### User admin lab
 
 
 
