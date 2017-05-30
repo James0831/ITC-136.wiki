@@ -37,3 +37,5 @@ Writing and exiting:<br>
 :wq! will write and quit (even if there is an error)<br>
 :w writes the file without quiting<br>
 :q! will force to quit with out writing<br>
+
+[VIM cheat sheet](https://www.fprintf.net/vimCheatSheet.html)
