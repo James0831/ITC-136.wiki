@@ -39,6 +39,16 @@ Working with loops<br>
        echo $FILE
     done
 
+
+    #!/bin/sh
+    for user in $( cat /etc/passwd | awk -F ":" '{print $1}'); do
+       echo "There is a user called $user"
+    done
+    
+    //the output is "There is a user called [all the usernames]"
+      
+
+
 ### output
     /root/.bash_history
     /root/.bash_logout
