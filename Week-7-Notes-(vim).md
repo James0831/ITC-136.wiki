@@ -1,3 +1,5 @@
+![Vim Cheat Sheet](https://github.com/James0831/ITC-136/blob/master/useraccount/vimCheatSheet.JPG)
+
 * going over log commands
 * sudo su to root then cd /var
 * in var we cd /log and then ls -l to look around
