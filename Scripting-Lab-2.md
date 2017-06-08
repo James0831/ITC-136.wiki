@@ -1,0 +1,1 @@
+When you're done, write a wiki page describing how to use the script that links to the script in your github.  Submit the link to your wiki.
