@@ -1,5 +1,3 @@
-When you're done, write a wiki page describing how to use the script that links to the script in your github.  Submit the link to your wiki.
-
 Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running
 
     #!/bin/bash
@@ -23,7 +21,7 @@ In the top part of the script is where we defined each of the variable that we u
 * username - to get our username we used $USER to retrieve the user name that is logged in
 * userid - we started with the id command with the -u option and the username we found above, this gives us only the UID and not all of the extra stuff
 * privileges - sudo -l so you can see all the privileges the user has, then piped to grep '(' to get the first opening parenthesis to limit the amount of information on the page
-* processes - 
+* processes - ps -aux prints all processes owned by the user then we grep it to $username and grep it again to /usr/bin so we only see the processes that are running in /usr/bin for the $username
 
 ### The Output
 * In each of these lines we echo how we want to display our information.
