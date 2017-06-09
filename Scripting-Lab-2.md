@@ -1,12 +1,14 @@
 When you're done, write a wiki page describing how to use the script that links to the script in your github.  Submit the link to your wiki.
 
+Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running
+
     #!/bin/bash
 
     location=$( pwd )
     username=$USER
     userid=$( id -u $username )
     privileges=$( sudo -l | grep '(' )
-    ``processes=$( ps -aux | grep $username | grep /usr/bin )
+    processes=$( ps -aux | grep $username | grep /usr/bin )
 
     echo "You are currently at: $location"
     echo -e  "\nYour user name is: $username"
@@ -17,4 +19,7 @@ When you're done, write a wiki page describing how to use the script that links 
 
 In the top part of the script is where we defined each of the variable that we used.
 * location - to get our location we used pwd (print working directory) and this writes the full pathname of the current working directory
-* username - to get our username we used $USER
+* username - to get our username we used $USER to retrieve the user name that is logged in
+* userid - we started with the id command with the -u option and the username we found above, this gives us only the UID and not all of the extra stuff
+* privileges - sudo -l so you can see all the privileges the user has, then piped to grep '(' to get the first opening parenthesis to limit the amount of information on the page
+* processes - 
