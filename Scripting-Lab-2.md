@@ -17,9 +17,14 @@ Where am I and what is going on?: Write a script that will print your (the user'
     echo -e "\nProcesses currently running:"
     echo "$processes"
 
+### Variables
 In the top part of the script is where we defined each of the variable that we used.
 * location - to get our location we used pwd (print working directory) and this writes the full pathname of the current working directory
 * username - to get our username we used $USER to retrieve the user name that is logged in
 * userid - we started with the id command with the -u option and the username we found above, this gives us only the UID and not all of the extra stuff
 * privileges - sudo -l so you can see all the privileges the user has, then piped to grep '(' to get the first opening parenthesis to limit the amount of information on the page
 * processes - 
+
+### The Output
+* In each of these lines we echo how we want to display our information.
+* To use the escape characters you need to use -e after echo
