@@ -1,4 +1,5 @@
-Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running
+Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running<br>
+Here is the link to our script in github [Scripting Lab 2](https://github.com/quanh206/ITC-136/blob/master/script_lab.sh)
 
     #!/bin/bash
 
